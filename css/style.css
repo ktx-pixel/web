@@ -1,1 +1,133 @@
+body {
+    margin: 20px;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    color: #222;
+}
 
+#layout {
+    width: 900px;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+#layout > tbody > tr > td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    vertical-align: top;
+}
+
+#header {
+    text-align: center;
+    font-family: cursive;
+    font-size: 22px;
+    color: #234;
+}
+
+#header h1 {
+    margin: 4px;
+    font-size: 28px;
+}
+
+#header p {
+    margin: 4px;
+}
+
+.form-table td {
+    padding: 8px;
+}
+
+input,
+button {
+    font: inherit;
+    margin: 3px;
+    padding: 5px;
+}
+
+button {
+    border: 1px solid #aaa;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ddd;
+}
+
+.x-btn.selected {
+    background: #234;
+    color: white;
+}
+
+#r-checks label {
+    margin-right: 8px;
+}
+
+#error {
+    color: #b00;
+}
+
+#error:not(:empty)::before {
+    content: "Ошибка: ";
+}
+
+#canvas-cell {
+    text-align: center;
+}
+
+#canvas-cell canvas {
+    border: 1px solid #ccc;
+}
+
+#results {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#results th,
+#results td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+#results th {
+    background: #eee;
+}
+
+.hit {
+    color: green;
+}
+
+.miss {
+    color: #b00;
+}
+
+#canvas-cell {
+    width: 620px;
+    min-width: 620px;
+    text-align: center;
+}
+
+#canvas-cell .graph-item {
+    display: inline-block;
+    width: 190px;
+    margin: 4px;
+    vertical-align: top;
+}
+
+#canvas-cell .graph-item:only-child {
+    width: 400px;
+}
+
+#canvas-cell canvas {
+    width: 100%;
+    height: auto;
+}
+
+#canvas-cell p {
+    margin: 4px 0;
+}
+
+#results td:nth-child(2) {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
