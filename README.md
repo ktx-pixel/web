@@ -39,9 +39,6 @@ JavaScript проверяет ввод и выводит сообщение об
 | [style.css](style.css) | Вёрстка и оформление |
 | [script.js](script.js) | Валидация, проверка попадания, графики и история |
 
-## Запуск
-
-Выполни команду из папки `Lab1` и открой [localhost:8000](http://localhost:8000).
 
 ```bash
 python3 -m http.server 8000
