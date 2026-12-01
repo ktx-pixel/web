@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>lab1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<table id="layout">
+    <tr>
+        <td colspan="2" id="header">
+            <h1>Тонков Николай Павлович</h1>
+            <p>Группа: P3215 | Вариант: 99999</p>
+        </td>
+    </tr>
+
+    <tr>
+        <td id="form-cell">
+            <form id="point-form" novalidate>
+                <table class="form-table">
+                    <tr>
+                        <td class="label">X:</td>
+                        <td id="x-buttons">
+                            <button type="button" class="x-btn" value="-2">-2</button>
+                            <button type="button" class="x-btn" value="-1.5">-1.5</button>
+                            <button type="button" class="x-btn" value="-1">-1</button>
+                            <button type="button" class="x-btn" value="-0.5">-0.5</button>
+                            <button type="button" class="x-btn" value="0">0</button>
+                            <button type="button" class="x-btn" value="0.5">0.5</button>
+                            <button type="button" class="x-btn" value="1">1</button>
+                            <button type="button" class="x-btn" value="1.5">1.5</button>
+                            <button type="button" class="x-btn" value="2">2</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="label">Y:</td>
+                        <td><input type="text" id="y-input" placeholder="от -5 до 3" autocomplete="off"></td>
+                    </tr>
+                    <tr>
+                        <td class="label">R:</td>
+                        <td id="r-checks">
+                            <label><input type="checkbox" class="r-check" value="1">1</label>
+                            <label><input type="checkbox" class="r-check" value="2">2</label>
+                            <label><input type="checkbox" class="r-check" value="3">3</label>
+                            <label><input type="checkbox" class="r-check" value="4">4</label>
+                            <label><input type="checkbox" class="r-check" value="5">5</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" id="buttons">
+                            <button type="submit" id="submit-btn">Проверить</button>
+                            <button type="button" id="clear-btn">Очистить</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2"><div id="error"></div></td>
+                    </tr>
+                </table>
+            </form>
+        </td>
+<td id="canvas-cell">
+            <canvas id="graph" width="400" height="400"></canvas>
+        </td>
+    </tr>
+
+    <tr>
+        <td colspan="2" id="results-cell">
+            <table id="results">
+                <thead>
+                <tr>
+                    <th>X</th>
+                    <th>Y</th>
+                    <th>R</th>
+                    <th>Результат</th>
+                    <th>Дата и время</th>
+                </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </td>
+    </tr>
+</table>
+<script src="script.js"></script>
+</body>
+</html>
